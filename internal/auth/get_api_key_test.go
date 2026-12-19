@@ -23,10 +23,10 @@ func TestGetAPIKey(t *testing.T) {
 			wantErr: nil,
 		},
 		{
-			name:        "missing Authorization header",
-			headers:     http.Header{},
-			wantKey:     "",
-			wantErr:     ErrNoAuthHeaderIncluded,
+			name:    "missing Authorization header",
+			headers: http.Header{},
+			wantKey: "",
+			wantErr: ErrNoAuthHeaderIncluded,
 		},
 		{
 			name: "wrong scheme prefix",
